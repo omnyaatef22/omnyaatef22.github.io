@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Omneya Ahmed · AI Engineer & Lecturer</title>
+<meta name="description" content="Omneya Ahmed: AI engineer and assistant lecturer in Cairo. LLM agents, RAG, n8n automation and federated learning research.">
+<meta property="og:title" content="Omneya Ahmed · AI Engineer">
+<meta property="og:description" content="AI Engineer · Assistant Lecturer · n8n &amp; Agentic AI Instructor">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f766e'/><text x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Georgia' font-weight='700'>O</text></svg>">
+<style>
+:root{--bg:#faf8f4;--ink:#0f1a1a;--mut:#5b6766;--line:#e4dfd5;--acc:#0f766e;--acc2:#14b8a6;--card:#fff;--soft:#eef6f4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+nav{position:sticky;top:0;z-index:10;background:rgba(250,248,244,.85);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+nav.s{border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:Fraunces,serif;font-weight:700;font-size:20px;text-decoration:none}.logo b{color:var(--acc)}
+.links{display:flex;gap:26px;font-size:14px;font-weight:500}.links a{text-decoration:none;color:var(--mut)}.links a:hover{color:var(--acc)}
+.hero{padding:96px 0 72px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-180px;top:-120px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,#ccfbf1 0,rgba(204,251,241,0) 70%);z-index:-1}
+.eyebrow{font-size:13px;letter-spacing:2.5px;text-transform:uppercase;color:var(--acc);font-weight:600}
+h1{font-family:Fraunces,serif;font-weight:600;font-size:clamp(44px,7vw,84px);line-height:1.02;margin:14px 0 20px;letter-spacing:-1.5px}
+h1 em{font-style:italic;color:var(--acc)}
+.lede{font-size:clamp(17px,2vw,20px);color:var(--mut);max-width:720px;margin:0 0 34px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--ink);transition:.2s}
+.btn.p{background:var(--ink);color:#fff}.btn.p:hover{background:var(--acc);border-color:var(--acc)}
+.btn:not(.p):hover{background:var(--ink);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:64px;border-top:1px solid var(--line)}
+.stat{padding:22px 20px 0 0}.stat b{font-family:Fraunces,serif;font-size:44px;font-weight:600;color:var(--acc);display:block;line-height:1}.stat span{color:var(--mut);font-size:14px}
+section{padding:84px 0;border-top:1px solid var(--line)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+h2{font-family:Fraunces,serif;font-weight:600;font-size:clamp(32px,4vw,46px);margin:6px 0 0;letter-spacing:-.6px;line-height:1.1}
+.sh p{color:var(--mut);max-width:440px;margin:0}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:start}
+.about p{font-size:18px;margin:0}
+.facts{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14px}.facts div:last-child{border:0}
+.facts span{color:var(--mut)}.facts b{text-align:right;font-weight:600}
+.job{display:grid;grid-template-columns:200px 1fr;gap:36px;padding:34px 0;border-bottom:1px solid var(--line)}.job:last-child{border:0}
+.when{font-weight:600;color:var(--acc);font-size:14px}.when span{display:block;color:var(--mut);font-weight:400;margin-top:4px}
+.job h3{font-size:22px;margin:0;font-family:Fraunces,serif;font-weight:600}
+.org{color:var(--acc);font-weight:600;font-size:15px;margin:2px 0 10px}.org em{color:var(--mut);font-weight:400}
+.job p{margin:0 0 10px;color:#334140}
+.job ul{margin:0;padding-left:18px}.job li{margin:7px 0;color:#334140}.job li::marker{color:var(--acc2)}
+.job li b{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.chips span{font-size:12.5px;font-weight:500;padding:5px 11px;border-radius:999px;background:var(--soft);color:var(--acc);border:1px solid #cdeae5}
+#studio{background:var(--ink);color:#e9efee;border:0}
+#studio h2{color:#fff}#studio .eyebrow{color:var(--acc2)}#studio .sh p{color:#9fb0ae}
+.studio-intro{display:flex;gap:12px;flex-wrap:wrap;margin:-14px 0 34px}
+.studio-intro .btn{border-color:#e9efee;color:#e9efee}.studio-intro .btn:hover{background:#e9efee;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.proj{display:block;text-decoration:none;padding:24px;border-radius:16px;background:#16302e;border:1px solid #23413e;transition:.25s;transition-delay:var(--d)}
+.proj:hover{transform:translateY(-4px);border-color:var(--acc2);background:#173a37}
+.ptop{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.cat{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:var(--acc2);font-weight:600}
+.arrow{color:#6f8b88;transition:.2s}.proj:hover .arrow{color:var(--acc2);transform:translate(2px,-2px)}
+.proj h3{margin:0;font-size:20px;font-family:Fraunces,serif;color:#fff;font-weight:600}
+.psub{color:#9fb0ae;font-size:14px;margin-bottom:10px}
+.proj p{margin:0;font-size:14px;color:#c4d1cf;line-height:1.55}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.three{grid-template-columns:repeat(3,1fr)}
+.tcard,.edu,.pub,.skill{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.tcard h3,.edu h3{margin:4px 0 0;font-size:19px;font-family:Fraunces,serif;font-weight:600}
+.tcard p,.edu p{margin:0;color:#334140;font-size:15px}
+.tdates{font-size:13px;color:var(--mut);font-weight:600}
+.pubs{display:grid;gap:16px}
+.epub{border-left:3px solid var(--acc);padding:2px 0 2px 10px;margin:8px 0;font-size:14px}.epub span{color:var(--mut)}.epub span b{color:var(--acc)}
+.ptitle{font-family:Fraunces,serif;font-size:21px;font-weight:600;line-height:1.3}
+.pauth{color:var(--mut);margin:8px 0 2px;font-size:15px}.pauth b{color:var(--acc)}
+.pvenue{font-style:italic;font-size:15px}
+.research{display:grid;grid-template-columns:1fr 1.4fr;gap:40px}
+.research .lead{font-size:18px;color:#334140}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skill h4{margin:0 0 4px;font-size:16px}
+.honor{display:flex;gap:14px;align-items:flex-start;background:var(--soft);border-radius:16px;padding:20px 24px;margin-top:18px;border:1px solid #cdeae5}
+.honor .medal{font-size:26px;line-height:1}
+footer{background:var(--ink);color:#e9efee;padding:84px 0 40px}
+footer h2{color:#fff}
+.contact{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:36px 0 56px}
+.contact a{display:block;padding:20px;border-radius:14px;border:1px solid #23413e;text-decoration:none;transition:.2s}
+.contact a:hover{border-color:var(--acc2);background:#16302e}
+.contact small{display:block;color:var(--acc2);font-size:11px;letter-spacing:1.6px;text-transform:uppercase;font-weight:600;margin-bottom:6px}
+.contact span{font-size:15px;word-break:break-all}
+.fine{color:#6f8b88;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.three{grid-template-columns:1fr}.links{display:none}.about,.research,.two{grid-template-columns:1fr}.grid,.skills{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr 1fr}.job{grid-template-columns:1fr;gap:10px}.stats{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid,.skills,.contact{grid-template-columns:1fr}.hero{padding-top:64px}}
+@media print{nav,.cta{display:none}}
+</style>
+</head>
+<body>
+<nav id="nav"><div class="wrap"><a class="logo" href="#top">Omneya<b>.</b></a>
+<div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#studio">Projects</a><a href="#teaching">Teaching</a><a href="#contact">Contact</a></div>
+<a class="btn p" style="padding:8px 16px;font-size:13px" href="Omneya_Ahmed_CV.pdf" download>Download CV</a></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="eyebrow">AI Engineer · Lecturer · Instructor, Cairo</div>
+<h1>I build AI that <em>does the work</em>,<br>and teach others to build it.</h1>
+<p class="lede">I'm <b style="color:var(--ink)">Omneya Ahmed</b>. I design LLM agents, RAG systems and n8n automations for real businesses, research federated learning at Cairo University, and have taught AI since 2017.</p>
+<div class="cta">
+<a class="btn p" href="Omneya_Ahmed_CV.pdf" download>↓ CV (PDF)</a>
+<a class="btn" href="Omneya_Ahmed_CV.docx" download>↓ CV (Word)</a>
+<a class="btn" href="#studio">See my projects →</a>
+</div>
+<div class="stats"><div class="stat"><b>8+</b><span>years teaching AI & CS</span></div><div class="stat"><b>15</b><span>n8n AI automation projects</span></div><div class="stat"><b>7</b><span>specialist LLM agents shipped</span></div><div class="stat"><b>2</b><span>peer-reviewed publications</span></div></div>
+</div></header>
+
+<section id="about"><div class="wrap"><div class="about">
+<div><div class="eyebrow">About</div><h2 style="margin-bottom:22px">Research depth, product instincts.</h2><p>I'm an AI engineer and assistant lecturer who builds LLM systems and teaches others to build them. As Senior AI Engineer at JOE 13 I designed a LangGraph multi-agent assistant for contracts, data analysis, SQL, RAG, scheduling and task management. In my project portfolio, OMNA Automation Studio, I have built 15 AI automations in n8n for clinics, pharmacies, restaurants, HR teams and schools, running on WhatsApp, Telegram, Messenger and Instagram. I train DEPI learners in the Machine Learning & AI and n8n Automation & Agentic AI tracks. I've published on federated deep learning for medical imaging and I'm a PhD candidate at Cairo University, researching federated learning with multimodal models and LLMs.</p></div>
+<div class="facts reveal">
+<div><span>Based in</span><b>Cairo, Egypt</b></div>
+<div><span>Projects</span><b>OMNA Automation Studio (15 n8n projects)</b></div>
+<div><span>Teaching</span><b>Assistant Lecturer, EELU · DEPI</b></div>
+<div><span>Research</span><b>PhD candidate, Cairo University</b></div>
+<div><span>Focus</span><b>LLM agents · RAG · Automation · FL</b></div>
+<div><span>Languages</span><b>Arabic · English (IELTS 6.5)</b></div>
+</div></div></div></section>
+
+<section id="experience"><div class="wrap">
+<div class="sh"><div><div class="eyebrow">Experience</div><h2>Where I've built things.</h2></div><p>Industry AI engineering, university teaching and national training programmes.</p></div>
+
+<article class="job reveal">
+  <div class="when">09/2024 – 09/2025<span>Saudi Arabia · Remote</span></div>
+  <div class="what">
+    <h3>Senior AI Engineer</h3><div class="org">JOE 13</div>
+    <p>Designed and built a multi-agent AI assistant framework with LLMs, LangChain, LangGraph and Milvus to automate everyday business work.</p>
+    <ul><li><b>Orchestrator (LangGraph):</b> intent routing, memory and tool calling across all of the specialist agents.</li><li><b>Specialist agents:</b> a contract generator (DOCX/PDF), schema-aware data analysis of CSV/XLSX with Gemini, a hybrid RAG agent (BM25 + embeddings), a natural-language SQL agent, a Google Calendar scheduler and a Trello task and reporting agent.</li><li>Mentored a trainee for 3 months and gave them hands-on experience in LLM and generative AI development.</li></ul>
+    <div class="chips"><span>LangGraph</span><span>LangChain</span><span>Milvus</span><span>RAG</span><span>Gemini</span><span>SQL</span></div>
+  </div>
+</article>
+<article class="job reveal">
+  <div class="when">01/2024 – Present<span>Cairo, Egypt</span></div>
+  <div class="what">
+    <h3>Assistant Lecturer</h3><div class="org">The Egyptian E-Learning University (EELU) <em>· Teaching Assistant, 09/2017 – 12/2023</em></div>
+    <p>I teach Machine Learning, Artificial Intelligence, NLP, Database Systems, Object-Oriented Programming and Software Engineering.</p>
+    <ul><li>I supervise AI graduation projects, some recognised by ITAC and ITIDA:</li><li><b>Sign Language Learning App:</b> real-time AI interpretation from video, daily practice, quizzes and an animated dictionary.</li><li><b>Parkinson Awakening:</b> diagnosis from EEG brainwave signals with deep learning.</li><li><b>Bell Pepper Leaf Spot Detection:</b> a React Native app with a CNN classifier, a Django REST API.</li><li><b>Physiotherapy</b> (AI posture analysis) and <b>Dental</b> (oral disease detection) AI platforms.</li></ul>
+    
+  </div>
+</article>
+</div></section>
+
+<section id="studio"><div class="wrap">
+<div class="sh"><div><div class="eyebrow">Projects · OMNA Automation Studio</div><h2>15 automation projects, each with a live demo.</h2></div><p>OMNA is the name I use for my n8n project portfolio. Every project is a set of n8n workflows with AI at the centre, plus validation, human handoff and error handling. Open any card to try it in the browser.</p></div>
+<div class="studio-intro"><a class="btn" href="https://omnyaatef22.github.io/OMNA-Automation-Projects/" target="_blank" rel="noopener">Open the project hub ↗</a><a class="btn" href="https://github.com/omnyaatef22" target="_blank" rel="noopener">Workflows on GitHub ↗</a></div>
+<div class="grid">
+<a class="proj reveal" href="https://omnyaatef22.github.io/Full-HR-Automated-system/" target="_blank" rel="noopener" style="--d:0ms">
+  <div class="ptop"><span class="cat">HR</span><span class="arrow">↗</span></div>
+  <h3>OMNA People</h3><div class="psub">HR Portal</div>
+  <p>Ask HR (RAG), get coached by three specialist agents, apply, and watch the recruiter agent screen applications.</p>
+</a>
+<a class="proj reveal" href="https://omnyaatef22.github.io/OMNA-Nile-Smile-AI-Hub/" target="_blank" rel="noopener" style="--d:60ms">
+  <div class="ptop"><span class="cat">Healthcare</span><span class="arrow">↗</span></div>
+  <h3>Nile Smile Dental</h3><div class="psub">AI Support Hub</div>
+  <p>One AI receptionist for WhatsApp, Telegram, Messenger and Instagram, with a human staff desk on Telegram.</p>
+</a>
+<a class="proj reveal" href="https://omnyaatef22.github.io/Dawaa-Pharmacy-Assistant/" target="_blank" rel="noopener" style="--d:120ms">
+  <div class="ptop"><span class="cat">Healthcare</span><span class="arrow">↗</span></div>
+  <h3>Dawaa</h3><div class="psub">Pharmacy Assistant</div>
+  <p>WhatsApp medicine requests and prescriptions, with pharmacist approvals, stock holds and nightly reorders.</p>
+</a>
+<a class="proj reveal" href="https://omnyaatef22.github.io/OMNA-Nile-Smile-Lite-Bot/" target="_blank" rel="noopener" style="--d:0ms">
+  <div class="ptop"><span class="cat">Healthcare</span><span class="arrow">↗</span></div>
+  <h3>Nile Smile Dental</h3><div class="psub">Lite Bot</div>
+  <p>A lighter clinic assistant: one AI agent on WhatsApp and Telegram that answers from the clinic's own information.</p>
+</a>
+<a class="proj reveal" href="https://omnyaatef22.github.io/OMNA-Talabat-Mini/" target="_blank" rel="noopener" style="--d:60ms">
+  <div class="ptop"><span class="cat">Food</span><span class="arrow">↗</span></div>
+  <h3>Talabat Mini</h3><div class="psub">Restaurant Orders</div>
+  <p>Customers order in plain words; AI maps it to the menu and the kitchen works it from Telegram buttons.</p>
+</a>
+<a class="proj reveal" href="https://omnyaatef22.github.io/OMNA-Fenjan-Cafe/" target="_blank" rel="noopener" style="--d:120ms">
+  <div class="ptop"><span class="cat">Food</span><span class="arrow">↗</span></div>
+  <h3>Fenjan Café</h3><div class="psub">Order by DM</div>
+  <p>Coffee orders by Messenger and Instagram DM in Arabic, English or Franco, with kitchen updates from Telegram.</p>
+</a>
+<a class="proj reveal" href="https://omnyaatef22.github.io/OMNA-Bayt-Leads/" target="_blank" rel="noopener" style="--d:0ms">
+  <div class="ptop"><span class="cat">Sales</span><span class="arrow">↗</span></div>
+  <h3>Bayt Leads</h3><div class="psub">Real Estate</div>
+  <p>Leads from ads, web and WhatsApp are scored, matched to listings and followed up until a viewing is booked.</p>
+</a>
+<a class="proj reveal" href="https://omnyaatef22.github.io/OMNA-HR-Radar/" target="_blank" rel="noopener" style="--d:60ms">
+  <div class="ptop"><span class="cat">HR</span><span class="arrow">↗</span></div>
+  <h3>HR Radar</h3><div class="psub">Recruiting</div>
+  <p>Applications validated and scored fairly by AI; strong candidates get an interview slot from the calendar.</p>
+</a>
+<a class="proj reveal" href="https://omnyaatef22.github.io/OMNA-Seat-Events/" target="_blank" rel="noopener" style="--d:120ms">
+  <div class="ptop"><span class="cat">Events</span><span class="arrow">↗</span></div>
+  <h3>Seat</h3><div class="psub">Event Registration</div>
+  <p>InstaPay proof checked by AI, tickets by email, a self-filling waitlist and a Telegram door bot.</p>
+</a>
+<a class="proj reveal" href="https://omnyaatef22.github.io/OMNA-Hader-Attendance/" target="_blank" rel="noopener" style="--d:0ms">
+  <div class="ptop"><span class="cat">Education</span><span class="arrow">↗</span></div>
+  <h3>Hader</h3><div class="psub">School Attendance</div>
+  <p>A 20-second attendance form; parents of absent or late students hear on WhatsApp, with SMS fallback.</p>
+</a>
+<a class="proj reveal" href="https://omnyaatef22.github.io/OMNA-Fatora-Flow/" target="_blank" rel="noopener" style="--d:60ms">
+  <div class="ptop"><span class="cat">Finance</span><span class="arrow">↗</span></div>
+  <h3>Fatora Flow</h3><div class="psub">Invoices</div>
+  <p>Invoices arrive by email or Telegram, AI reads them, rules check them, finance approves with one tap.</p>
+</a>
+<a class="proj reveal" href="https://omnyaatef22.github.io/OMNA-Post-Pilot/" target="_blank" rel="noopener" style="--d:120ms">
+  <div class="ptop"><span class="cat">Marketing</span><span class="arrow">↗</span></div>
+  <h3>Post Pilot</h3><div class="psub">Social Media</div>
+  <p>AI drafts posts from a content plan, approved on Telegram and published to Facebook and LinkedIn on time.</p>
+</a>
+<a class="proj reveal" href="https://omnyaatef22.github.io/OMNA-Mozakra/" target="_blank" rel="noopener" style="--d:0ms">
+  <div class="ptop"><span class="cat">Education</span><span class="arrow">↗</span></div>
+  <h3>Mozakra</h3><div class="psub">AI Study Coach</div>
+  <p>Drop a lecture PDF; AI writes a checked quiz bank and each student gets an adaptive 5-minute daily review.</p>
+</a>
+<a class="proj reveal" href="https://omnyaatef22.github.io/OMNA-Khabar/" target="_blank" rel="noopener" style="--d:60ms">
+  <div class="ptop"><span class="cat">Media</span><span class="arrow">↗</span></div>
+  <h3>Khabar</h3><div class="psub">News Podcast</div>
+  <p>A 2-minute Arabic news podcast every morning: RSS merged, Gemini writes and reads it, posted to Telegram.</p>
+</a>
+<a class="proj reveal" href="https://omnyaatef22.github.io/OMNA-Matloob/" target="_blank" rel="noopener" style="--d:120ms">
+  <div class="ptop"><span class="cat">Education</span><span class="arrow">↗</span></div>
+  <h3>Matloob</h3><div class="psub">Internship Hunter</div>
+  <p>Searches job feeds and scores each post against the student's profile to surface the best matches.</p>
+</a></div>
+</div></section>
+
+<section id="teaching"><div class="wrap">
+<div class="sh"><div><div class="eyebrow">Teaching & Training</div><h2>Helping people get from Python to production.</h2></div><p>University courses, national training programmes and bootcamps, with the graduation projects that come out of them.</p></div>
+<div class="two">
+<div class="tcard reveal"><div class="tdates">Current</div><h3>Technical Instructor</h3><div class="org">DEPI (Digital Egypt Pioneers Initiative)</div><p><b>Machine Learning & AI track:</b> I teach Python and data preprocessing through ML and deep learning to deployment. <b>n8n Automation & Agentic AI track:</b> I teach AI-powered workflows, RAG and knowledge bases, multi-agent orchestration, OCR and document handling, event-driven and scheduled architectures, and validation and recovery of AI output.</p></div>
+<div class="tcard reveal"><div class="tdates">11/2024 – Present</div><h3>Online AI Instructor</h3><div class="org">AMIT Learning</div><p>I deliver a full AI diploma covering maths, Python, ML, NLP, computer vision and deep learning, with Azure, MLOps and MLflow for end-to-end deployment.</p></div>
+<div class="tcard reveal"><div class="tdates">03/2025 – 06/2025</div><h3>Course Presenter</h3><div class="org">almentor</div><p>I presented filmed video lessons for the Digital Egypt Cubs Initiative with Egypt's Ministry of Communications and IT.</p></div>
+<div class="tcard reveal"><div class="tdates">01/2023 – 10/2023</div><h3>Online AI Instructor</h3><div class="org">GoMyCode</div><p>I coached three groups in parallel through the full AI diploma, from Python fundamentals to deep learning and their graduation projects.</p></div></div>
+</div></section>
+
+<section id="education"><div class="wrap">
+<div class="sh"><div><div class="eyebrow">Education</div><h2>Academic path.</h2></div></div>
+<div class="two three">
+<div class="edu reveal"><div class="tdates">09/2024 – Present</div><h3>PhD in Computer Science & Artificial Intelligence</h3><div class="org">Cairo University, Faculty of Computers & Artificial Intelligence</div><p>Research focus: federated learning combined with multimodal learning and large language models.</p></div>
+<div class="edu reveal"><div class="tdates">02/2018 – 07/2023</div><h3>MSc in Artificial Intelligence</h3><div class="org">The Egyptian E-Learning University</div><p>Thesis: a Python federated learning framework that measures how brain tumours respond to chemotherapy, using swarm optimisation for parameter tuning.</p><div class="eyebrow" style="font-size:11px;margin:14px 0 6px">Publications</div><div class="epub"><b>Federated learning approach for measuring the response of brain tumors to chemotherapy</b><br><span><b>O. Atef</b>, M. A. Salam, and H. Abdelsalam. <i>International Journal of Advanced Computer Science and Applications (IJACSA), vol. 13, no. 10, 2022.</i></span></div><div class="epub"><b>Brain disease diagnosis using federated deep learning</b><br><span>M. Abdul Salam et al.. <i>PeerJ Computer Science, vol. 12, Feb. 2026.</i></span></div></div>
+<div class="edu reveal"><div class="tdates">09/2013 – 06/2017</div><h3>BSc in Computers & Information Technology, IT Department</h3><div class="org">The Egyptian E-Learning University</div><p>GPA 3.81 / 4. Graduation project Light4Blind, an AI assistant that recognises faces, objects, moving cars and currency and reads text aloud for blind users.</p></div></div>
+<div class="honor reveal"><div class="medal">🏅</div><div><b>Second-Class Medal of Excellence</b>, awarded by the President of Egypt to the best CS graduate. Her graduation project Light4Blind graduated with honours and was accepted by ITAC, ITIDA and the Academy of Scientific Research and Technology.</div></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<div class="sh"><div><div class="eyebrow">Skills</div><h2>Toolbox.</h2></div></div>
+<div class="skills">
+<div class="skill reveal"><h4>Generative AI & Agents</h4><div class="chips"><span>LLMs</span><span>RAG</span><span>hybrid search</span><span>LangChain</span><span>LangGraph</span><span>multi-agent systems</span><span>prompt engineering</span></div></div>
+<div class="skill reveal"><h4>AI Automation</h4><div class="chips"><span>n8n</span><span>WhatsApp Cloud API</span><span>Telegram</span><span>Messenger</span><span>Instagram</span><span>Google Workspace</span><span>Docker</span></div></div>
+<div class="skill reveal"><h4>ML & Deep Learning</h4><div class="chips"><span>TensorFlow</span><span>PyTorch</span><span>Keras</span><span>CNNs</span><span>NLP</span><span>computer vision</span><span>federated learning</span><span>RL</span><span>swarm optimisation</span></div></div>
+<div class="skill reveal"><h4>Programming & Cloud</h4><div class="chips"><span>Python</span><span>Java</span><span>C++</span><span>SQL</span><span>MongoDB</span><span>Milvus</span><span>Azure</span><span>AWS</span><span>GCP</span><span>MLflow</span></div></div>
+<div class="skill reveal"><h4>Languages</h4><div class="chips"><span>Arabic (native)</span><span>English (IELTS 6.5 · B2/C1)</span></div></div></div>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+<div class="eyebrow" style="color:var(--acc2)">Contact</div>
+<h2>Let's build something useful.</h2>
+<div class="contact">
+<a href="mailto:omnya22@outlook.com"><small>Email</small><span>omnya22@outlook.com</span></a>
+<a href="tel:+201155211664"><small>Phone</small><span>+20 115 521 1664</span></a>
+<a href="https://github.com/omnyaatef22" target="_blank" rel="noopener"><small>GitHub</small><span>github.com/omnyaatef22</span></a>
+<a href="https://omnyaatef22.github.io/OMNA-Automation-Projects/" target="_blank" rel="noopener"><small>Projects</small><span>OMNA Automation Studio</span></a>
+</div>
+<div class="fine"><span>© 2026 Omneya Ahmed · Cairo, Egypt</span><span><a href="Omneya_Ahmed_CV.pdf" download>CV (PDF)</a> · <a href="Omneya_Ahmed_CV.docx" download>CV (Word)</a></span></div>
+</div></footer>
+<script>
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('s',scrollY>10));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body></html>
